@@ -6,6 +6,18 @@ An independently developed operations portfolio demonstrating how structured wor
 
 ---
 
+## Explore the Portfolio
+
+### 📄 Full Operations Case Study Portfolio
+
+[**VIEW FULL CASE STUDY PORTFOLIO (PDF)**](./Allison_Token_Scaling_Operational_Excellence_Case_Study.pdf)
+
+The full portfolio includes two independent case studies demonstrating operational problem-solving, incident response, business continuity, workflow optimization, and data-driven performance reporting.
+
+The interactive Excel workbook below serves as a technical companion to the portfolio, demonstrating how these concepts can be translated into practical operational tools.
+
+---
+
 ## Interactive Vendor Onboarding Dashboard
 
 ![Vendor Onboarding Dashboard Preview](dashboard-preview.png)
